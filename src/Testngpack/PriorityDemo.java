@@ -1,0 +1,24 @@
+package Testngpack;
+
+import org.testng.SkipException;
+import org.testng.annotations.Test;
+
+public class PriorityDemo {
+	  @Test(priority=1)
+	  public void Reg() {
+		  System.out.println("Reg test case");
+	  }
+	  @Test(priority=2)
+	  public void Login() {
+		  System.out.println("Login Test  Case");
+	  }
+	  @Test(priority=3)
+	  public void Home() {
+		  throw new SkipException("under construction");
+		  //System.out.println("Home Tet Case");
+	  }
+	  @Test(priority=4)
+	  public void Logout() {
+		  System.out.println("Log-out test cases");
+	  }
+}
